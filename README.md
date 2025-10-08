@@ -15,5 +15,5 @@ This project focuses on analyzing Zepto’s inventory dataset using PostgreSQL t
 
 ## Files
 - zepto_project.sql → All SQL queries with comments
-- project_screenshots/ → Screenshots of queries and outputs
+
 
